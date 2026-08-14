@@ -2,15 +2,18 @@
 
 ## 📌 Project Overview
 
-This project is a mini API automation framework developed using **Java, Rest Assured, Maven, and TestNG**.
+This project is a mini REST API automation framework developed using **Java, Rest Assured, TestNG, and Maven**.
 
-The project demonstrates automated testing of REST APIs using the main HTTP methods:
+The framework demonstrates how REST APIs can be automated using reusable components, request specifications, POJO classes, data-driven testing, configuration files, and response validations.
+
+The project automates the following HTTP methods:
 
 - GET
 - POST
 - PUT
-- PATCH
 - DELETE
+
+---
 
 ## 🛠️ Technologies Used
 
@@ -18,42 +21,42 @@ The project demonstrates automated testing of REST APIs using the main HTTP meth
 - Rest Assured
 - TestNG
 - Maven
+- Hamcrest
 - Git & GitHub
-- IntelliJ IDEA
 
-## 🔍 API Operations Tested
+---
 
-| HTTP Method | Test Scenario | Purpose |
-|---|---|---|
-| GET | Get User | Retrieve user details |
-| POST | Create User | Create a new user |
-| PUT | Update User | Perform a complete update |
-| PATCH | Update User Partially | Update selected fields |
-| DELETE | Delete User | Delete an existing user |
-
-## 🧪 Test Validations
-
-The tests validate:
-
-- HTTP status codes
-- Response body fields
-- API responses
-- Request payloads
-- Successful CRUD operations
-
-## 📂 Project Structure
+## 🏗️ Framework Structure
 
 ```text
-RestAssured-API-Automation-MiniProject
+Rest-Assured-API-Automation-Framework
 │
 ├── src
+│   │
 │   ├── main
-│   │   └── java
+│   │   ├── java
+│   │   │   │
+│   │   │   ├── base
+│   │   │   │   └── BaseTest.java
+│   │   │   │
+│   │   │   ├── POJO
+│   │   │   │   └── Post.java
+│   │   │   │
+│   │   │   ├── specifications
+│   │   │   │   └── RequestSpec.java
+│   │   │   │
+│   │   │   └── utils
+│   │   │       └── ConfigReader.java
+│   │   │
+│   │   └── resources
+│   │       └── config.properties
 │   │
 │   └── test
 │       └── java
 │           └── tests
-│               └── UserTest.java
+│               ├── GetPostTest.java
+│               └── UserApiTest.java
 │
 ├── pom.xml
+├── README.md
 └── .gitignore
