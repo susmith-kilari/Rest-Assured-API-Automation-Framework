@@ -1,4 +1,4 @@
-# Rest Assured API Automation Mini Project
+# Rest Assured API Automation Framework
 
 ## 📌 Project Overview
 
